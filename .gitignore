@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+myenv/
+gautamenv/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environment secrets & local uploads
+.env
+.env.*
+backend/uploads/
+uploads/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
